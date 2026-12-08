@@ -1,0 +1,23 @@
+{
+  "source_title": "Apostila Aplicação Total IP Completa (6.52.0)",
+  "readme_title": "📚 Apostila Oficial — Aplicação Total IP Completa (v6.52.0)",
+  "readme_description": "Documentação operacional completa extraída e estruturada a partir do PDF oficial, dividida por módulos funcionais com índice navegável, remoção de cabeçalhos repetidos e imagens desduplicadas e otimizadas.",
+  "slug": "apostila_6_52",
+  "start_page": 6,
+  "header_banner_hashes": [
+    "e6125c18e0ec765a1db16c235fa06d31"
+  ],
+  "modules": [
+    {"id": "00", "slug": "00_introducao_login_status", "title": "Módulo 0.0 — Introdução, Login (TPhone), Status e Pontuações", "start_marker": "A Total IP", "keywords": "TPhone, Login, Logout, Status personalizados, Siga-me, Pontuações"},
+    {"id": "01", "slug": "01_pagina_inicial", "title": "Módulo 1.0 — Página Inicial", "start_marker": "1.0 Página Inicial", "keywords": "Ramal, Status/Pausa, Notificações, Agendas, Busca, Ligações, Monitoria, DAC, Campanhas, Voicemail, Speech Analytics"},
+    {"id": "02", "slug": "02_favoritos", "title": "Módulo 2.0 — Favoritos", "start_marker": "2.0 Favoritos", "keywords": "Favoritos, Atalhos, Menu"},
+    {"id": "03", "slug": "03_relatorios_dac", "title": "Módulo 3.0 — Relatórios e DAC", "start_marker": "3.0 Relatórios", "keywords": "DAC, Grupos de Atendimento, Qualidade, Produtividade, Ligações Excedidas, Nível de Serviço, Pausa, Tabulação, Aderência"},
+    {"id": "04", "slug": "04_gravacoes_monitoria_speech", "title": "Módulo 4.0 — Gravações, Monitoria e Speech Analytics", "start_marker": "4.0 Gravações", "keywords": "Gravações, Monitoria, Salas de Conferência, Formulários, Não Conformidade, Falhas Graves, Speech Analytics, Workspace"},
+    {"id": "05", "slug": "05_tarifador", "title": "Módulo 5.0 — Tarifador", "start_marker": "5.0 Tarifador", "keywords": "Tarifador, Custo Usuário, Grupos, Canal, Filial, Receptivo, Campanha, Exportação, Retarifador, Tempo Real"},
+    {"id": "06", "slug": "06_campanhas_discador", "title": "Módulo 6.0 — Campanhas e Estratégias de Discagem", "start_marker": "6.0 Campanhas", "keywords": "Estratégias de Discagem, Filtros, Campanhas, URA, Agente CPC, Agente Virtual, Tabulação, Daily, Cockpit"},
+    {"id": "07", "slug": "07_relatorios_robo_ura", "title": "Módulo 7.0 — Relatórios de Robô", "start_marker": "7.0 Relatórios de Robô", "keywords": "Ligações por Robô, Estatísticas de Uso, URA de Pesquisa, Encerramentos no Robô, Falhas de Integração"},
+    {"id": "08", "slug": "08_dashboard", "title": "Módulo 8.0 — Dashboard", "start_marker": "8.0 Dashboard", "keywords": "Dashboard Campanhas, Dashboard Robôs, Metabase, Consulta SQL, Coleções, Métricas"},
+    {"id": "09", "slug": "09_administracao_sistema", "title": "Módulo 9.0 — Administração, Rotas, Robôs e Córtex IA", "start_marker": "9.0 Administração", "keywords": "Usuários, Grupos, DAC, Licenças, White List, Lista de Bloqueio, Rotas, Bilhetagem, Log do Sistema, Robôs Dinâmicos, Áudio, Causas de Desligamento, Córtex"},
+    {"id": "10", "slug": "10_informacoes", "title": "Módulo 10.0 — Informações", "start_marker": "10.0 Informações", "keywords": "Informações da Aplicação, Versão, Total IP"}
+  ]
+}
